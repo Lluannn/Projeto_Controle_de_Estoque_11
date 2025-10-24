@@ -1,4 +1,3 @@
-
 import pandas as pd
 import random
 
@@ -48,4 +47,5 @@ print(produto_maior_valor.to_string())
 print(f"\n MÉDIA DO VALOR TOTAL: R$ {media_valor_total:,.2f}\n")
 
 print("PRODUTOS COM VALOR TOTAL ACIMA DA MÉDIA:\n")
+
 print(acima_media.to_string(index=False))
